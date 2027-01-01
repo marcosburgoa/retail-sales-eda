@@ -1,0 +1,118 @@
+{
+  "I1": {
+    "variacao_receita_pct": 61.98717627955668,
+    "contrib_clientes_pct": 161.11246738674834,
+    "contrib_frequencia_pct": -122.41685061098042,
+    "contrib_ticket_pct": 61.30438322423206,
+    "var_clientes_pct": 117.5201127488402,
+    "var_frequencia_pct": -44.593539910654826,
+    "var_ticket_pct": 34.40666687444156,
+    "clientes_2021": 34058,
+    "clientes_2024": 74083,
+    "freq_2021": 11.31243760643608,
+    "freq_2024": 6.267821227542081,
+    "ticket_2021": 126.73930995460432,
+    "ticket_2024": 170.346082129651,
+    "perda_clientes_2022_para_2023_pct": 39.569958035938456,
+    "receita_mensal_jan2024": 8446448.88,
+    "receita_mensal_dez2024": 3029226.93,
+    "queda_jan_dez_2024_pct": -64.13608875118179,
+    "clientes_jan2024": 32408,
+    "clientes_dez2024": 14809,
+    "queda_clientes_2024_pct": -54.30449271784745,
+    "queda_2022_pct": -36.84312139920088,
+    "pico_2022": "01/2022",
+    "vale_2022": "09/2022",
+    "recuperacao_apos_2022_x": 2.43336207914836,
+    "ticket_2023_vs_2022_dentro_categoria_pct": 94.94642436370214
+  },
+  "I2": {
+    "app_2021": 21.985415681368924,
+    "app_2024": 31.000267713239367,
+    "loja_2021": 44.02599323654236,
+    "loja_2024": 36.257490944078974,
+    "ticket_app": 175.74521157611213,
+    "ticket_loja": 155.62562446270513,
+    "ticket_site": 187.7417913319332,
+    "ticket_whatsapp": 119.3639927270128,
+    "sat_app": 6.912741955730365,
+    "sat_loja": 6.87143799347994,
+    "sat_whatsapp": 6.627575939311679,
+    "d_satisfacao": 0.1966095867711072,
+    "app_cresce_em_todas_classes": true
+  },
+  "I3": {
+    "lider": "eletrônicos",
+    "lider_pct_receita": 16.321666605254727,
+    "lider_ticket": 533.1199226447044,
+    "top4_categorias": [
+      "eletrônicos",
+      "roupas",
+      "orgânicos",
+      "carnes"
+    ],
+    "top4_pct_receita": 47.27824032724005,
+    "alta_freq_baixo_ticket": [
+      "snack",
+      "refrigerante",
+      "bebidas_energéticas",
+      "doces",
+      "cerveja"
+    ],
+    "ticket_eletronicos": 533.1199226447044,
+    "ticket_paes": 43.33349076196898,
+    "pct_compras_alta_freq": 40.27919508208219,
+    "pct_receita_alta_freq": 17.79188665202174
+  },
+  "I4": {
+    "efeito_bruto_pct": 66.97411458352572,
+    "efeito_controlado_pct": 15.627567690613153,
+    "ic_inf": 15.315037661788367,
+    "ic_sup": 15.940944747032027,
+    "ticket_sim": 206.0983390074463,
+    "ticket_nao": 123.43131120743234,
+    "adesao_classe_A": 72.42118405993133,
+    "adesao_classe_D": 24.561257325604004,
+    "freq_dif_mediana_pct": -5.067586216108339
+  },
+  "I5": {
+    "efeito_campanha_pct": -1.3787750824501566,
+    "ic_camp_inf": -1.6777973807394986,
+    "ic_camp_sup": -1.078843382901551,
+    "ticket_camp_sim": 166.4091486663979,
+    "ticket_camp_nao": 167.70089034169428,
+    "pct_sem_registro_campanha": 19.36136320698386,
+    "efeito_desc_aparente_pct": -21.47802484411665,
+    "efeito_desc_ajustado_pct": -11.040451423414744,
+    "desconto_classe_A": 6.3313243871212475,
+    "desconto_classe_D": 14.673235634747892
+  },
+  "I6": {
+    "pct_receita_top10": 35.840826593891826,
+    "receita_por_cliente_top": 9125.689531,
+    "receita_por_cliente_demais": 1815.114068111111,
+    "compras_top": 25.4135,
+    "compras_demais": 14.760955555555556,
+    "pct_top_classes_AB1": 51.85,
+    "pct_demais_classes_AB1": 8.412222222222223,
+    "pct_top_fidelidade": 78.97,
+    "pct_demais_fidelidade": 36.85333333333333
+  },
+  "I7": {
+    "pct_fora_preferido": 20.183922745875353,
+    "sat_dentro": 6.831440847072677,
+    "sat_fora": 6.752015690896702,
+    "d_sat": 0.04969721276170008,
+    "d_ticket": 0.014666750786606297,
+    "ticket_dentro": 161.1625050467627,
+    "ticket_fora": 159.7788011332509
+  },
+  "I8": {
+    "amplitude_pontos": 9.852463324196137,
+    "mes_forte": "jan",
+    "mes_fraco": "set",
+    "forte_pct": 4.0792707610283685,
+    "fraco_pct": -5.773192563167768,
+    "correlacao_entre_anos": 0.07225821461135737
+  }
+}
