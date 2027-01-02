@@ -7,6 +7,15 @@ O público-alvo é um executivo de negócio, com pouca profundidade em dados. Po
 
 > A empresa é real e seu nome não é citado em nenhum lugar do projeto. Todos os resultados publicados são agregados; nenhum cliente é identificado e a base bruta **não** está no repositório.
 
+## Por onde começar
+
+1. Leia [`docs/RESUMO.md`](docs/RESUMO.md): meia página com a pergunta, o método e o resultado.
+2. Abra `reports/apresentacao.html` (10 slides) no navegador (não abra no editor de texto).
+3. Leia `notebooks/` na ordem 00, 01, 02, 03, 04. Eles são o caminho de aprendizado: mostram o raciocínio passo a passo.
+4. Use `reports/dashboard.html` para explorar com filtros.
+5. Ficou em dúvida com um termo? Procure em [`docs/GLOSSARIO.md`](docs/GLOSSARIO.md).
+6. Só depois, se quiser ver como foi feito por dentro, abra `src/` e `main.py`.
+
 ## O que foi entregue
 
 | Entrega | Arquivo | Para quem |
